@@ -4,7 +4,7 @@ description: A graph visualization of Kenya's 13th Parliament. Every member and 
 github: https://github.com/mwananchi-tech/bunge-graph
 live: https://bunge-graph.mwananchi.tech
 accentColor: red
-order: 2
+order: 7
 ---
 
 An experimental view of the parliamentary record: members as faces, bills and topics as dots, and a line for every time a member spoke on one. Built on the msingi and Bunge Hub data.
